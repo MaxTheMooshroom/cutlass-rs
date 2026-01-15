@@ -1,0 +1,3 @@
+[submodule "rsmodules/zoglin"]
+	path = rsmodules/zoglin
+	url = https://github.com/MaxTheMooshroom/zoglin
