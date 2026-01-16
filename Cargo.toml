@@ -1,11 +1,10 @@
 [package]
-name = "cutlass-rs"
-version = "0.1.0"
-edition = "2024"
-
-[dependencies]
+    name = "cutlass-rs"
+    version = "0.1.0"
+    edition = "2024"
 
 [workspace]
-members = [
-    "",
-]
+    members = [
+        "rsmodules/zoglin",
+        "rsmodules/cpml-parser",
+    ]
